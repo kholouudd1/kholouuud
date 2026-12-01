@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة النتائج</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <h2>نظام إدارة النتائج</h2>
+
+    <hr>
+
+    <h3>إدارة نتائج الطلاب</h3>
+    <p>إضافة الطلاب ومتابعة درجاتهم.</p>
+
+    <hr>
+
+    <h3>إضافة طالب جديد</h3>
+
+    <p>
+        <label for="studentName">اسم الطالب:</label>
+        <input type="text" id="studentName">
+    </p>
+
+    <p>
+        <label for="subject1">درجة المادة الأولى:</label>
+        <input type="number" id="subject1" min="0" max="100" step="any">
+    </p>
+
+    <p>
+        <label for="subject2">درجة المادة الثانية:</label>
+        <input type="number" id="subject2" min="0" max="100" step="any">
+    </p>
+
+    <p>
+        <label for="subject3">درجة المادة الثالثة:</label>
+        <input type="number" id="subject3" min="0" max="100" step="any">
+    </p>
+
+    <p>
+        <label for="attendance">نسبة الحضور:</label>
+        <input type="number" id="attendance" min="0" max="100" step="any">
+    </p>
+
+    <button type="button" id="addStudentBtn">إضافة طالب</button>
+
+    <p id="errorMessage" hidden></p>
+    <p id="successMessage" hidden></p>
+
+    <hr>
+
+    <h3>قائمة الطلاب</h3>
+
+    <p id="studentCount">عدد الطلاب: 0</p>
+
+    <div id="studentsList">
+        <p class="empty-message">لم تتم إضافة أي طالب حتى الآن.</p>
+    </div>
+
+    <hr>
+
+    <h3>لجنة الرأفة</h3>
+
+    <p>
+        يتم معالجة الطلاب الذين يتراوح متوسط درجاتهم بين 40 و49.
+    </p>
+
+    <button type="button" id="mercyBtn">
+        تفعيل لجنة الرأفة
+    </button>
+
+    <div id="mercyReport">
+        <p>لم يتم إنشاء التقرير بعد.</p>
+    </div>
+
+    <hr>
+
+    <footer>
+        <p>Student Results Management System</p>
+    </footer>
+
+</body>
+</html>
